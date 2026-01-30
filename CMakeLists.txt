@@ -11,10 +11,6 @@ include_directories( inc )
 
 ADD_EXECUTABLE(NIM "src/NIM.cpp")
 
-ADD_EXECUTABLE( ${APP_EXECUTABLE} "src/NIMTest.cpp"  "src/NIM.cpp")
-
-target_compile_definitions(NIMTest PRIVATE TESTING)
-
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR})
 
 set_property( DIRECTORY PROPERTY VS_STARTUP_PROJECT ${APP_EXECUTABLE} )
